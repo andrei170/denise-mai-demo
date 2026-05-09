@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vancouver Real Estate Blog. Mai Real Estate Group.</title>
+  <meta name="description" content="Vancouver real estate insights, neighbourhood guides, market updates, and seller / buyer playbooks from Denise Mai PREC* and the Mai Real Estate Group.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/page.css">
+  <style>
+    .blog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+    @media (max-width: 900px) { .blog-grid { grid-template-columns: 1fr; } }
+    .blog-card { background: var(--white); border-radius: 4px; overflow: hidden; border: 1px solid var(--line); display: block; transition: all 0.3s; }
+    .blog-card:hover { border-color: var(--gold); transform: translateY(-3px); box-shadow: 0 16px 40px rgba(10, 49, 97, 0.1); }
+    .blog-vis { aspect-ratio: 16/9; padding: 32px; display: flex; flex-direction: column; justify-content: space-between; color: var(--white); }
+    .blog-vis.v1 { background: linear-gradient(135deg, var(--navy) 0%, var(--navy-deep) 100%); }
+    .blog-vis.v2 { background: linear-gradient(135deg, var(--gold) 0%, var(--gold-deep) 100%); }
+    .blog-vis.v3 { background: linear-gradient(135deg, #2A4D6E 0%, var(--navy-deep) 100%); }
+    .blog-vis-num { font-family: 'Playfair Display', serif; font-size: 64px; font-weight: 600; line-height: 1; opacity: 0.4; }
+    .blog-vis-tag { font-size: 11px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; opacity: 0.85; }
+    .blog-body { padding: 28px; }
+    .blog-meta { font-size: 12px; color: var(--ink-soft); letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 12px; }
+    .blog-card h2 { font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 500; color: var(--navy); margin-bottom: 12px; line-height: 1.3; }
+    .blog-card p { color: var(--ink-soft); font-size: 14px; margin-bottom: 16px; }
+    .blog-link { font-size: 13px; font-weight: 600; letter-spacing: 0.5px; color: var(--gold); }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="../" class="brand">Mai <span>Real Estate Group</span></a>
+    <nav class="nav-links">
+      <a href="../sellers/">Sellers</a>
+      <a href="../buyers/">Buyers</a>
+      <a href="../investors/">Investors</a>
+      <a href="../mortgage-calculator/">Mortgage Calc</a>
+      <a href="../blog/">Blog</a>
+    </nav>
+    <a href="tel:7788580996" class="nav-call">778-858-0996</a>
+  </div>
+</header>
+
+<div class="container-narrow breadcrumb"><a href="../">Home</a> · Blog</div>
+
+<section class="page-hero">
+  <div class="container-narrow">
+    <div class="page-eyebrow">Mai Real Estate Group · Vancouver Insights</div>
+    <h1><em>Plain-English</em> Vancouver real estate.</h1>
+    <p class="page-sub">Neighbourhood deep-dives, market updates, seller and buyer playbooks. Written by 12-year veterans of the Greater Vancouver market.</p>
+  </div>
+</section>
+
+<section class="body-content" style="padding: 64px 0;">
+  <div class="container">
+    <div class="blog-grid">
+      <a href="vancouver-detached-pricing-q1-2026/" class="blog-card">
+        <div class="blog-vis v1"><div class="blog-vis-tag">Market Update · 8 min read</div><div class="blog-vis-num">01</div></div>
+        <div class="blog-body">
+          <div class="blog-meta">Q1 2026 · Market Trends</div>
+          <h2>Vancouver Detached Pricing Trends Q1 2026: What the Numbers Actually Say</h2>
+          <p>Greater Vancouver detached benchmark up 3.2% YoY, but neighbourhoods are diverging fast. Where prices accelerated, where they stalled, and what it means for sellers and buyers.</p>
+          <span class="blog-link">Read the full update →</span>
+        </div>
+      </a>
+
+      <a href="should-i-sell-vancouver-home-now-or-wait-2026/" class="blog-card">
+        <div class="blog-vis v2"><div class="blog-vis-tag">Seller Playbook · 12 min read</div><div class="blog-vis-num">02</div></div>
+        <div class="blog-body">
+          <div class="blog-meta">Decision Guide · Sellers</div>
+          <h2>Should I Sell My Vancouver Home Now or Wait? 2026 Decision Guide</h2>
+          <p>The five questions that decide whether to list this spring or hold for 2027. Rate environment, equity position, life-stage timing, and the cost of waiting on a rising or falling market.</p>
+          <span class="blog-link">Read the decision guide →</span>
+        </div>
+      </a>
+
+      <a href="best-schools-burnaby-2026/" class="blog-card">
+        <div class="blog-vis v3"><div class="blog-vis-tag">Neighbourhood Guide · 10 min read</div><div class="blog-vis-num">03</div></div>
+        <div class="blog-body">
+          <div class="blog-meta">Burnaby · Family Buyers</div>
+          <h2>Best Schools in Burnaby 2026: Catchment Map for Real Estate Buyers</h2>
+          <p>Top-rated Burnaby elementary and secondary catchments, ranked by Fraser Institute scores, with the neighbourhoods and price ranges that get you in.</p>
+          <span class="blog-link">Read the school guide →</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="final-cta">
+  <div class="container-narrow">
+    <h2>Want monthly market updates <em>delivered free?</em></h2>
+    <p>Sold-comp recaps, neighbourhood trends, and the moves we're watching. Zero spam.</p>
+    <a href="../#newsletter" class="cta-btn">Subscribe to Newsletter</a>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>© 2026 Mai Real Estate Group · DENISE MAI PREC* · LIC #160106 · <a href="../">Back to homepage</a></p>
+  </div>
+</footer>
+
+<div class="sticky-actions">
+  <a href="https://wa.me/17788580996" target="_blank" rel="noopener" class="sticky-btn wa">W</a>
+  <a href="tel:7788580996" class="sticky-btn call">☎</a>
+</div>
+
+</body>
+</html>

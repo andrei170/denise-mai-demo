@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vancouver Mortgage Calculator. Mai Real Estate Group.</title>
+  <meta name="description" content="Calculate your Vancouver mortgage payment, including BC property transfer tax and CMHC insurance. Free interactive tool from Denise Mai PREC* and the Mai Real Estate Group.">
+  <link rel="canonical" href="https://andrei170.github.io/denise-mai-demo/mortgage-calculator/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/page.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+    {"@type":"Question","name":"How is a Vancouver mortgage calculated?","acceptedAnswer":{"@type":"Answer","text":"A Vancouver mortgage payment is calculated from four inputs: home price, down payment, mortgage rate, and amortization period (typically 25-30 years in Canada). For Canadian mortgages, the standard formula uses semi-annual compounding rather than monthly. Add BC property transfer tax (1% on first $200K, 2% on $200K-$2M, 3% above $2M) and CMHC insurance for down payments under 20% of the home price."}},
+    {"@type":"Question","name":"What is BC property transfer tax?","acceptedAnswer":{"@type":"Answer","text":"BC property transfer tax is a one-time tax paid by the buyer at closing. It is 1% on the first $200,000 of purchase price, 2% on the portion from $200,000 to $2 million, 3% on the portion from $2 million to $3 million, and 5% on the portion above $3 million for residential properties. First-time home buyers may qualify for full or partial exemption."}},
+    {"@type":"Question","name":"Do I need CMHC insurance in Vancouver?","acceptedAnswer":{"@type":"Answer","text":"CMHC insurance (or equivalent from Sagen/Canada Guaranty) is required when your down payment is less than 20% of the home purchase price. The premium ranges from 2.8% to 4.0% of the mortgage amount depending on down payment size. CMHC insurance protects the lender, not the buyer. Down payments above 20% do not require CMHC insurance."}},
+    {"@type":"Question","name":"What is the Vancouver minimum down payment?","acceptedAnswer":{"@type":"Answer","text":"In Canada the minimum down payment is 5% on homes up to $500,000, 10% on the portion between $500,000 and $1 million, and 20% on homes priced above $1 million. For a $1.5M Vancouver detached home, the minimum down payment is $200,000. Most Vancouver detached purchases above $1M cannot use CMHC-insured financing."}},
+    {"@type":"Question","name":"What mortgage rate should I expect in Vancouver in 2026?","acceptedAnswer":{"@type":"Answer","text":"As of 2026, 5-year fixed Canadian mortgage rates range from approximately 4.5% to 5.5% for insured purchases and slightly higher for uninsured. Variable rates track the Bank of Canada policy rate. The Mai Real Estate Group works with mortgage broker partners who shop multiple lenders for the best available rate."}}
+  ]}
+  </script>
+  <style>
+    .calc-wrapper { max-width: 920px; margin: 0 auto; padding: 0 28px; }
+    .calc { background: var(--white); border-radius: 4px; padding: 40px; box-shadow: 0 16px 40px rgba(10, 49, 97, 0.1); border-top: 4px solid var(--gold); }
+    .calc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+    @media (max-width: 720px) { .calc-grid { grid-template-columns: 1fr; gap: 24px; } }
+    .calc-input-group { margin-bottom: 24px; }
+    .calc-input-group label { display: block; font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--navy); margin-bottom: 8px; }
+    .calc-input-group input { width: 100%; padding: 14px 16px; border: 1px solid var(--line); border-radius: 2px; font-family: 'Inter', sans-serif; font-size: 16px; background: var(--cream); color: var(--ink); }
+    .calc-input-group input:focus { outline: 2px solid var(--gold); border-color: var(--gold); }
+    .calc-input-help { font-size: 12px; color: var(--ink-soft); margin-top: 6px; }
+    .calc-result { background: linear-gradient(135deg, var(--navy) 0%, var(--navy-deep) 100%); color: var(--white); padding: 32px; border-radius: 4px; }
+    .calc-result-label { font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); margin-bottom: 8px; }
+    .calc-result-value { font-family: 'Playfair Display', serif; font-size: 48px; font-weight: 600; color: var(--white); line-height: 1; margin-bottom: 6px; }
+    .calc-result-period { font-family: 'Playfair Display', serif; font-style: italic; font-size: 18px; color: rgba(255,255,255,0.75); margin-bottom: 24px; }
+    .calc-breakdown { padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.15); }
+    .calc-row { display: flex; justify-content: space-between; padding: 8px 0; font-size: 14px; }
+    .calc-row .lbl { color: rgba(255,255,255,0.7); }
+    .calc-row .val { color: var(--white); font-weight: 600; font-family: 'Playfair Display', serif; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="../" class="brand">Mai <span>Real Estate Group</span></a>
+    <nav class="nav-links">
+      <a href="../sellers/">Sellers</a>
+      <a href="../buyers/">Buyers</a>
+      <a href="../investors/">Investors</a>
+      <a href="../mortgage-calculator/">Mortgage Calc</a>
+      <a href="../comparison/">Why us</a>
+    </nav>
+    <a href="tel:7788580996" class="nav-call">778-858-0996</a>
+  </div>
+</header>
+
+<div class="container-narrow breadcrumb"><a href="../">Home</a> · Mortgage Calculator</div>
+
+<section class="page-hero">
+  <div class="container-narrow">
+    <div class="page-eyebrow">Free Tool · Greater Vancouver</div>
+    <h1>Vancouver mortgage calculator. <em>BC tax included.</em></h1>
+    <p class="page-sub">Calculate your monthly mortgage payment, BC property transfer tax, and CMHC insurance in one place. Updated for 2026 rates and BC tax brackets.</p>
+  </div>
+</section>
+
+<section class="body-content" style="padding: 64px 0;">
+  <div class="calc-wrapper">
+    <div class="calc">
+      <div class="calc-grid">
+        <div>
+          <div class="calc-input-group">
+            <label>Home Price (CAD)</label>
+            <input type="number" id="price" value="1500000" min="100000" max="20000000" step="10000">
+            <div class="calc-input-help">Average Vancouver detached: ~$1.95M</div>
+          </div>
+          <div class="calc-input-group">
+            <label>Down Payment (CAD)</label>
+            <input type="number" id="down" value="300000" min="0" step="5000">
+            <div class="calc-input-help">Min 5% under $500K, 10% on $500K-$1M, 20% above $1M</div>
+          </div>
+          <div class="calc-input-group">
+            <label>Interest Rate (%)</label>
+            <input type="number" id="rate" value="5.0" min="0" max="15" step="0.05">
+            <div class="calc-input-help">2026 Canadian 5-year fixed range: ~4.5% to 5.5%</div>
+          </div>
+          <div class="calc-input-group">
+            <label>Amortization (years)</label>
+            <input type="number" id="years" value="25" min="5" max="35" step="1">
+            <div class="calc-input-help">Standard Canadian: 25 years. Insured max: 25. Uninsured: up to 30.</div>
+          </div>
+        </div>
+
+        <div class="calc-result">
+          <div class="calc-result-label">Monthly Payment</div>
+          <div class="calc-result-value" id="monthly">$7,015</div>
+          <div class="calc-result-period">Principal + Interest</div>
+
+          <div class="calc-breakdown">
+            <div class="calc-row"><span class="lbl">Mortgage Amount</span><span class="val" id="mortgage">$1,200,000</span></div>
+            <div class="calc-row"><span class="lbl">Down Payment Percentage</span><span class="val" id="downpct">20%</span></div>
+            <div class="calc-row"><span class="lbl">CMHC Insurance Premium</span><span class="val" id="cmhc">$0</span></div>
+            <div class="calc-row"><span class="lbl">BC Property Transfer Tax</span><span class="val" id="ptt">$28,000</span></div>
+            <div class="calc-row"><span class="lbl">Total Cash Required at Closing</span><span class="val" id="cash">$328,000</span></div>
+            <div class="calc-row"><span class="lbl">Total Interest Over Term</span><span class="val" id="totint">$904,500</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="body-content">
+  <div class="container-narrow">
+    <h2>How the Vancouver mortgage calculation works</h2>
+    <p>This tool uses the standard Canadian mortgage formula with semi-annual compounding (the legal convention for Canadian fixed-rate mortgages, different from the US monthly-compounding approach). It then layers in BC-specific costs.</p>
+
+    <h3>BC Property Transfer Tax</h3>
+    <p>One-time tax paid at closing on every BC residential purchase:</p>
+    <ul>
+      <li>1% on the first $200,000</li>
+      <li>2% on the portion from $200,000 to $2,000,000</li>
+      <li>3% on the portion from $2,000,000 to $3,000,000</li>
+      <li>5% on the portion above $3,000,000</li>
+    </ul>
+    <p>First-time buyers and qualifying newly-built-home buyers may receive partial or full exemption. Speak with a BC real estate lawyer for your specific eligibility.</p>
+
+    <h3>CMHC Insurance</h3>
+    <p>Required when your down payment is less than 20% of the home price. Premium ranges from 2.8% to 4.0% of the mortgage amount depending on down payment size. The premium is added to your mortgage and amortized. CMHC insurance protects the lender, not you.</p>
+
+    <h3>What this calculator does not include</h3>
+    <ul>
+      <li>Property taxes (paid annually to the city, separate from the mortgage)</li>
+      <li>Strata fees (for condos and townhomes)</li>
+      <li>Home insurance (lender-required)</li>
+      <li>Closing legal fees (~$1,200-$2,500)</li>
+      <li>Title insurance (~$200-$400)</li>
+    </ul>
+
+    <div class="callout">
+      <strong>Want a real mortgage analysis from a partner broker?</strong>
+      <p>The Mai Real Estate Group works with mortgage broker partners who shop multiple lenders for the best available rate. Pre-approval typically takes 24-48 hours.</p>
+      <p><a href="../#valuation-form" style="color: var(--white); text-decoration: underline;">Request a mortgage broker introduction →</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="faq-section">
+  <div class="container">
+    <h2>Mortgage <em>Frequently Asked Questions</em></h2>
+    <div class="faq-item"><h3>How is a Vancouver mortgage calculated?</h3><p>From four inputs: home price, down payment, mortgage rate, amortization (typically 25-30 years). Canadian mortgages use semi-annual compounding rather than monthly. Add BC property transfer tax (1% on first $200K, 2% on $200K-$2M, 3% above $2M) and CMHC insurance for down payments under 20%.</p></div>
+    <div class="faq-item"><h3>What is BC property transfer tax?</h3><p>One-time tax paid by the buyer at closing. 1% on first $200K, 2% on $200K-$2M, 3% on $2M-$3M, 5% above $3M for residential. First-time buyers may qualify for partial or full exemption.</p></div>
+    <div class="faq-item"><h3>Do I need CMHC insurance in Vancouver?</h3><p>Required when down payment is less than 20%. Premium 2.8-4.0% of the mortgage amount. Protects the lender, not the buyer. Down payments above 20% do not require CMHC.</p></div>
+    <div class="faq-item"><h3>What is the Vancouver minimum down payment?</h3><p>5% on homes up to $500K, 10% on the portion $500K-$1M, 20% on homes above $1M. For a $1.5M Vancouver detached: minimum $200K.</p></div>
+    <div class="faq-item"><h3>What mortgage rate should I expect in 2026?</h3><p>5-year fixed range approximately 4.5%-5.5% insured, slightly higher uninsured. Variable rates track the Bank of Canada policy rate. The Mai Group's broker partners shop multiple lenders.</p></div>
+  </div>
+</section>
+
+<section class="final-cta">
+  <div class="container-narrow">
+    <h2>Ready to <em>get pre-approved?</em></h2>
+    <p>The Mai Group makes warm introductions to vetted Vancouver mortgage brokers. Pre-approval letter in 24-48 hours.</p>
+    <a href="../#valuation-form" class="cta-btn">Request Broker Intro</a>
+    <span class="phone-large">778-858-0996</span>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>© 2026 Mai Real Estate Group · DENISE MAI PREC* · LIC #160106 · <a href="../">Back to homepage</a></p>
+  </div>
+</footer>
+
+<div class="sticky-actions">
+  <a href="https://wa.me/17788580996" target="_blank" rel="noopener" class="sticky-btn wa">W</a>
+  <a href="tel:7788580996" class="sticky-btn call">☎</a>
+</div>
+
+<script>
+  function fmt(n) { return '$' + Math.round(n).toLocaleString(); }
+  function calc() {
+    var price = +document.getElementById('price').value || 0;
+    var down = +document.getElementById('down').value || 0;
+    var rate = +document.getElementById('rate').value || 0;
+    var years = +document.getElementById('years').value || 25;
+    var mortgage = Math.max(0, price - down);
+    var downpct = price > 0 ? (down / price * 100) : 0;
+    // CMHC premium tiers (2024-2026 guidelines)
+    var cmhc = 0;
+    if (downpct < 20 && price <= 1500000) {
+      var ratio = downpct;
+      var rate_cmhc = 0.0280;
+      if (ratio < 5) rate_cmhc = 0.0400;
+      else if (ratio < 10) rate_cmhc = 0.0400;
+      else if (ratio < 15) rate_cmhc = 0.0310;
+      else rate_cmhc = 0.0280;
+      cmhc = mortgage * rate_cmhc;
+    }
+    var loan = mortgage + cmhc;
+    // BC PTT
+    var ptt = 0;
+    if (price > 0) {
+      ptt = Math.min(price, 200000) * 0.01;
+      if (price > 200000) ptt += Math.min(price - 200000, 1800000) * 0.02;
+      if (price > 2000000) ptt += Math.min(price - 2000000, 1000000) * 0.03;
+      if (price > 3000000) ptt += (price - 3000000) * 0.05;
+    }
+    // Canadian semi-annual compounded
+    var r_eff = Math.pow(1 + (rate / 100) / 2, 2 / 12) - 1;
+    var n = years * 12;
+    var monthly = r_eff > 0 ? (loan * r_eff * Math.pow(1 + r_eff, n)) / (Math.pow(1 + r_eff, n) - 1) : loan / n;
+    var totint = monthly * n - loan;
+    document.getElementById('monthly').textContent = fmt(monthly);
+    document.getElementById('mortgage').textContent = fmt(mortgage);
+    document.getElementById('downpct').textContent = downpct.toFixed(1) + '%';
+    document.getElementById('cmhc').textContent = fmt(cmhc);
+    document.getElementById('ptt').textContent = fmt(ptt);
+    document.getElementById('cash').textContent = fmt(down + ptt);
+    document.getElementById('totint').textContent = fmt(totint);
+  }
+  ['price', 'down', 'rate', 'years'].forEach(function(id) { document.getElementById(id).addEventListener('input', calc); });
+  calc();
+</script>
+
+</body>
+</html>
