@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mai Real Estate Group. Top 1% Vancouver Realtor Team. Done For You.</title>
+  <meta name="description" content="Denise Mai PREC* and the Mai Real Estate Group. Top 1% in Greater Vancouver since 2015. Medallion Club since 2010. RE/MAX Hall of Fame. eXp Realty ICON Agent. Vancouver, Burnaby, Richmond, North Van, West Van, Coquitlam.">
+  <meta property="og:title" content="Mai Real Estate Group. Top 1% Vancouver. Done For You.">
+  <meta property="og:description" content="14 years in the top 1% of Greater Vancouver real estate. The DFY team for sellers, buyers, and investors.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "RealEstateAgent",
+    "name": "Denise Mai PREC* | Mai Real Estate Group",
+    "url": "https://andrei170.github.io/denise-mai-demo/",
+    "telephone": "+1-778-858-0996",
+    "address": {"@type": "PostalAddress", "streetAddress": "701 W Georgia St #1500", "addressLocality": "Vancouver", "addressRegion": "BC", "postalCode": "V6B 1H4", "addressCountry": "CA"},
+    "areaServed": ["Vancouver", "Burnaby", "Richmond", "North Vancouver", "West Vancouver", "Coquitlam", "New Westminster"],
+    "memberOf": {"@type": "Organization", "name": "eXp Realty"},
+    "award": ["RE/MAX Hall of Fame 2015", "RE/MAX Chairman's Award 2015", "Top 1% President's Club since 2015", "Top 10% Medallion Club since 2010", "eXp Realty ICON Agent since 2020"]
+  }
+  </script>
+  <style>
+    :root {
+      --navy: #0A3161;
+      --navy-deep: #061F3E;
+      --gold: #B29146;
+      --gold-deep: #8C7036;
+      --cream: #FAF8F2;
+      --bone: #EFE9DC;
+      --line: #DDD3C0;
+      --ink: #1A1A1A;
+      --ink-soft: #4A4A4A;
+      --white: #FFFFFF;
+      --red-accent: #C73B3B;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--ink); background: var(--cream);
+      line-height: 1.6; -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; height: auto; display: block; }
+    .container { max-width: 1240px; margin: 0 auto; padding: 0 28px; }
+
+    .care-bar {
+      background: var(--navy-deep); color: var(--white);
+      padding: 10px 0; text-align: center;
+      font-size: 13px; font-weight: 500; letter-spacing: 0.3px;
+    }
+    .care-bar strong { color: var(--gold); margin-left: 8px; letter-spacing: 1px; }
+
+    header {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(250, 248, 242, 0.97); backdrop-filter: blur(10px);
+      padding: 16px 0; border-bottom: 1px solid var(--line);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand-block {}
+    .brand {
+      color: var(--navy); font-family: 'Playfair Display', serif;
+      font-size: 26px; font-weight: 600; letter-spacing: 0.3px;
+    }
+    .brand span { color: var(--gold); font-style: italic; }
+    .brand-sub { font-size: 11px; letter-spacing: 2.5px; color: var(--ink-soft); margin-top: 2px; text-transform: uppercase; }
+    .nav-links { display: flex; gap: 28px; font-size: 14px; font-weight: 500; }
+    .nav-links a { color: var(--ink); transition: color 0.2s; }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-call {
+      background: var(--navy); color: var(--white);
+      padding: 11px 22px; border-radius: 2px;
+      font-size: 13px; font-weight: 600; letter-spacing: 1px;
+      text-transform: uppercase; transition: all 0.2s;
+      border: 1px solid var(--navy);
+    }
+    .nav-call:hover { background: var(--gold); border-color: var(--gold); }
+    @media (max-width: 900px) { .nav-links { display: none; } }
+
+    .hero {
+      padding: 96px 0 100px; position: relative;
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-deep) 100%);
+      color: var(--white); overflow: hidden;
+    }
+    .hero::before {
+      content: ''; position: absolute; top: -200px; right: -200px;
+      width: 600px; height: 600px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(178, 145, 70, 0.18) 0%, transparent 65%);
+    }
+    .hero-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 64px; align-items: center; position: relative; z-index: 1; }
+    @media (max-width: 1000px) { .hero-grid { grid-template-columns: 1fr; gap: 48px; } }
+    .hero-eyebrow {
+      font-size: 12px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase;
+      color: var(--gold); margin-bottom: 24px;
+    }
+    .hero h1 {
+      font-family: 'Playfair Display', serif; font-weight: 500;
+      font-size: clamp(40px, 5vw, 64px); line-height: 1.05;
+      margin-bottom: 24px; letter-spacing: -0.5px;
+    }
+    .hero h1 em { color: var(--gold); font-style: italic; font-weight: 400; }
+    .hero-sub {
+      font-size: 18px; color: rgba(255,255,255,0.85);
+      margin-bottom: 36px; max-width: 560px; line-height: 1.6;
+    }
+    .lead-card {
+      background: var(--white); color: var(--ink);
+      padding: 32px 28px; border-radius: 4px;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.35);
+      max-width: 460px;
+    }
+    .lead-card-title {
+      font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 500;
+      color: var(--navy); margin-bottom: 6px;
+    }
+    .lead-card-sub { font-size: 13px; color: var(--ink-soft); margin-bottom: 20px; }
+    .lead-form { display: flex; flex-direction: column; gap: 12px; }
+    .lead-form input {
+      padding: 14px 16px; border: 1px solid var(--line); border-radius: 2px;
+      font-family: inherit; font-size: 14px; background: var(--cream);
+    }
+    .lead-form input:focus { outline: 2px solid var(--gold); border-color: var(--gold); }
+    .lead-form button {
+      padding: 14px 20px; background: var(--navy); color: var(--white);
+      border: none; border-radius: 2px; font-family: inherit; font-size: 13px;
+      font-weight: 700; letter-spacing: 1.5px; cursor: pointer; text-transform: uppercase;
+      transition: all 0.2s;
+    }
+    .lead-form button:hover { background: var(--gold); }
+    .lead-card-note { font-size: 11px; color: var(--ink-soft); margin-top: 12px; text-align: center; }
+    .hero-phone-line { margin-top: 24px; display: flex; align-items: center; gap: 16px; }
+    .hero-phone-line .or { font-size: 12px; color: rgba(255,255,255,0.6); letter-spacing: 1.5px; text-transform: uppercase; }
+    .hero-phone-line .num { font-family: 'Playfair Display', serif; font-size: 26px; color: var(--white); }
+
+    .accolades-bar {
+      background: var(--white); padding: 36px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .accolades {
+      display: grid; grid-template-columns: repeat(5, 1fr); gap: 28px;
+      text-align: center;
+    }
+    @media (max-width: 1000px) { .accolades { grid-template-columns: repeat(2, 1fr); gap: 24px; } }
+    .accolade {}
+    .accolade-num {
+      font-family: 'Playfair Display', serif; font-size: 28px; font-weight: 600;
+      color: var(--navy); display: block; line-height: 1; margin-bottom: 8px;
+    }
+    .accolade-num em { color: var(--gold); font-style: italic; font-size: 22px; }
+    .accolade-lbl {
+      font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase;
+      color: var(--ink-soft); font-weight: 600;
+    }
+
+    section { padding: 100px 0; }
+    .section-header { text-align: center; max-width: 760px; margin: 0 auto 64px; }
+    .section-eyebrow {
+      font-size: 12px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase;
+      color: var(--gold); margin-bottom: 18px;
+    }
+    .section-title {
+      font-family: 'Playfair Display', serif; font-weight: 500;
+      font-size: clamp(34px, 4.5vw, 52px); line-height: 1.1; color: var(--navy);
+      margin-bottom: 18px; letter-spacing: -0.5px;
+    }
+    .section-title em { color: var(--gold); font-style: italic; font-weight: 400; }
+    .section-sub { font-size: 18px; color: var(--ink-soft); }
+
+    .audiences-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+    @media (max-width: 900px) { .audiences-grid { grid-template-columns: 1fr; } }
+    .audience {
+      background: var(--white); border-radius: 4px; overflow: hidden;
+      border: 1px solid var(--line); transition: all 0.3s;
+    }
+    .audience:hover { border-color: var(--gold); transform: translateY(-4px); box-shadow: 0 16px 40px rgba(10, 49, 97, 0.12); }
+    .audience-vis {
+      aspect-ratio: 16/9; padding: 40px 32px;
+      display: flex; flex-direction: column; justify-content: space-between;
+      color: var(--white);
+    }
+    .audience-vis.s1 { background: linear-gradient(135deg, var(--navy) 0%, var(--navy-deep) 100%); }
+    .audience-vis.s2 { background: linear-gradient(135deg, var(--gold) 0%, var(--gold-deep) 100%); }
+    .audience-vis.s3 { background: linear-gradient(135deg, #2A4D6E 0%, var(--navy-deep) 100%); }
+    .audience-mark {
+      font-family: 'Playfair Display', serif; font-size: 84px; font-weight: 600;
+      line-height: 0.9; opacity: 0.4; align-self: flex-end;
+    }
+    .audience-tag {
+      font-size: 11px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase;
+      opacity: 0.85;
+    }
+    .audience-body { padding: 32px 32px 36px; }
+    .audience h3 {
+      font-family: 'Playfair Display', serif; font-size: 28px; font-weight: 500;
+      color: var(--navy); margin-bottom: 12px;
+    }
+    .audience p { color: var(--ink-soft); font-size: 15px; margin-bottom: 20px; }
+    .audience ul { list-style: none; margin-bottom: 24px; }
+    .audience li {
+      font-size: 14px; color: var(--ink); padding: 8px 0 8px 22px;
+      position: relative; border-top: 1px solid var(--line);
+    }
+    .audience li::before {
+      content: '◆'; position: absolute; left: 0; top: 8px;
+      color: var(--gold); font-size: 9px;
+    }
+    .audience-cta {
+      display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: 2px;
+      text-transform: uppercase; color: var(--navy);
+      border-bottom: 2px solid var(--gold); padding-bottom: 4px;
+    }
+
+    .differentiator { background: var(--bone); }
+    .diff-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 64px; align-items: center; }
+    @media (max-width: 900px) { .diff-grid { grid-template-columns: 1fr; } }
+    .diff-vis {
+      aspect-ratio: 4/5; padding: 56px 40px;
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-deep) 100%);
+      color: var(--white); border-radius: 4px;
+      display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: 0 24px 56px rgba(10, 49, 97, 0.25);
+    }
+    .diff-vis-tag {
+      font-size: 11px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase;
+      color: var(--gold);
+    }
+    .diff-vis-mark {
+      font-family: 'Playfair Display', serif; font-style: italic;
+      font-size: 56px; line-height: 1.1; color: var(--white); font-weight: 400;
+    }
+    .diff-vis-mark em { color: var(--gold); }
+    .diff-vis-foot {
+      padding-top: 28px; border-top: 1px solid rgba(178, 145, 70, 0.4);
+      font-size: 13px; color: rgba(255,255,255,0.85); line-height: 1.7;
+    }
+    .diff-info h2 {
+      font-family: 'Playfair Display', serif; font-weight: 500;
+      font-size: clamp(34px, 4.5vw, 48px); line-height: 1.1; color: var(--navy);
+      margin-bottom: 24px; letter-spacing: -0.5px;
+    }
+    .diff-info h2 em { color: var(--gold); font-style: italic; font-weight: 400; }
+    .diff-info p { font-size: 17px; color: var(--ink-soft); margin-bottom: 16px; }
+    .diff-list { list-style: none; margin: 28px 0; }
+    .diff-list li {
+      padding: 14px 0 14px 32px; font-size: 16px; color: var(--ink);
+      position: relative; border-bottom: 1px solid var(--line);
+    }
+    .diff-list li strong { display: block; color: var(--navy); font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 600; margin-bottom: 4px; }
+    .diff-list li::before {
+      content: '01'; position: absolute; left: 0; top: 14px;
+      color: var(--gold); font-family: 'Playfair Display', serif; font-weight: 600; font-size: 14px;
+      counter-increment: section;
+    }
+    .diff-list { counter-reset: section; }
+    .diff-list li:nth-child(1)::before { content: '01'; }
+    .diff-list li:nth-child(2)::before { content: '02'; }
+    .diff-list li:nth-child(3)::before { content: '03'; }
+    .diff-list li:nth-child(4)::before { content: '04'; }
+
+    .process-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+    @media (max-width: 900px) { .process-grid { grid-template-columns: 1fr; } }
+    .step {
+      background: var(--white); padding: 36px 32px; border-radius: 4px;
+      border-top: 4px solid var(--gold);
+      transition: all 0.3s;
+    }
+    .step:hover { transform: translateY(-4px); box-shadow: 0 16px 40px rgba(10, 49, 97, 0.1); }
+    .step-num {
+      font-family: 'Playfair Display', serif; font-size: 56px; font-weight: 600;
+      color: var(--gold); line-height: 1; margin-bottom: 16px;
+    }
+    .step h4 {
+      font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 500;
+      color: var(--navy); margin-bottom: 12px;
+    }
+    .step p { font-size: 14px; color: var(--ink-soft); }
+
+    .neighborhoods { background: var(--navy); color: var(--white); }
+    .neighborhoods .section-title { color: var(--white); }
+    .neighborhoods .section-title em { color: var(--gold); }
+    .neighborhoods .section-sub { color: rgba(255,255,255,0.75); }
+    .neighborhoods .section-eyebrow { color: var(--gold); }
+    .nb-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+    }
+    @media (max-width: 900px) { .nb-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 540px) { .nb-grid { grid-template-columns: 1fr; } }
+    .nb-card {
+      background: rgba(255,255,255,0.04); border: 1px solid rgba(178, 145, 70, 0.3);
+      padding: 28px 24px; border-radius: 4px; transition: all 0.2s;
+      cursor: pointer;
+    }
+    .nb-card:hover { background: rgba(178, 145, 70, 0.1); border-color: var(--gold); transform: translateY(-2px); }
+    .nb-name {
+      font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 500;
+      color: var(--white); margin-bottom: 6px;
+    }
+    .nb-stat { font-size: 12px; color: var(--gold); letter-spacing: 0.5px; margin-bottom: 14px; }
+    .nb-foot { font-size: 12px; color: rgba(255,255,255,0.6); }
+    .nb-foot strong { color: var(--white); display: block; font-size: 14px; font-style: normal; }
+
+    .denise-section { background: var(--cream); }
+    .denise-grid { display: grid; grid-template-columns: 1fr 1.3fr; gap: 64px; align-items: center; }
+    @media (max-width: 900px) { .denise-grid { grid-template-columns: 1fr; } }
+    .denise-vis {
+      aspect-ratio: 4/5; padding: 56px 44px;
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-deep) 100%);
+      color: var(--white); border-radius: 4px;
+      display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: 0 24px 56px rgba(178, 145, 70, 0.3);
+    }
+    .denise-vis-tag {
+      font-size: 11px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase;
+    }
+    .denise-vis-name {
+      font-family: 'Playfair Display', serif; font-style: italic;
+      font-size: 64px; line-height: 1.05; color: var(--navy-deep); font-weight: 400;
+    }
+    .denise-vis-credo {
+      font-family: 'Playfair Display', serif; font-style: italic;
+      font-size: 17px; color: rgba(6, 31, 62, 0.85); line-height: 1.6;
+      padding-top: 24px; border-top: 1px solid rgba(6, 31, 62, 0.3);
+    }
+    .denise-info h2 {
+      font-family: 'Playfair Display', serif; font-weight: 500;
+      font-size: clamp(34px, 4.5vw, 48px); line-height: 1.1; color: var(--navy);
+      margin-bottom: 24px; letter-spacing: -0.5px;
+    }
+    .denise-info h2 em { color: var(--gold); font-style: italic; font-weight: 400; }
+    .denise-info p { font-size: 17px; color: var(--ink-soft); margin-bottom: 16px; }
+    .denise-quote {
+      font-family: 'Playfair Display', serif; font-style: italic;
+      font-size: 22px; color: var(--navy); padding: 28px 0;
+      border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+      margin: 32px 0;
+    }
+    .badges {
+      display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px;
+    }
+    .badge {
+      padding: 8px 14px; background: var(--white); border: 1px solid var(--line);
+      border-radius: 2px; font-size: 12px; font-weight: 600; color: var(--navy);
+      letter-spacing: 0.5px;
+    }
+    .badge::before { content: '★'; color: var(--gold); margin-right: 6px; }
+
+    .testimonials { background: var(--white); }
+    .test-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+    @media (max-width: 900px) { .test-grid { grid-template-columns: 1fr; } }
+    .test {
+      background: var(--cream); padding: 36px 32px; border-radius: 4px;
+      border-left: 4px solid var(--gold);
+    }
+    .test-stars { color: var(--gold); font-size: 18px; letter-spacing: 3px; margin-bottom: 16px; }
+    .test-quote {
+      font-family: 'Playfair Display', serif; font-style: italic;
+      font-size: 19px; color: var(--ink); margin-bottom: 20px; line-height: 1.5;
+    }
+    .test-author { font-size: 13px; color: var(--ink-soft); }
+    .test-author strong { color: var(--navy); display: block; font-size: 15px; font-style: normal; }
+
+    .final-cta {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-deep) 100%);
+      color: var(--white); text-align: center; padding: 100px 0;
+      position: relative; overflow: hidden;
+    }
+    .final-cta::before {
+      content: ''; position: absolute; top: -100px; left: 50%; transform: translateX(-50%);
+      width: 800px; height: 400px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(178, 145, 70, 0.18) 0%, transparent 65%);
+    }
+    .final-cta-content { position: relative; }
+    .final-cta h2 {
+      font-family: 'Playfair Display', serif; font-weight: 500;
+      font-size: clamp(36px, 5vw, 56px); line-height: 1.1;
+      margin-bottom: 18px; letter-spacing: -0.5px;
+    }
+    .final-cta h2 em { color: var(--gold); font-style: italic; font-weight: 400; }
+    .final-cta p { font-size: 19px; color: rgba(255,255,255,0.85); max-width: 640px; margin: 0 auto 36px; }
+    .final-actions { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; align-items: center; }
+    .cta-primary {
+      background: var(--gold); color: var(--navy-deep);
+      padding: 16px 32px; border-radius: 2px;
+      font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase;
+      border: 2px solid var(--gold); transition: all 0.2s;
+    }
+    .cta-primary:hover { background: transparent; color: var(--gold); }
+    .phone-large {
+      font-family: 'Playfair Display', serif; font-size: 32px;
+      color: var(--white);
+    }
+
+    footer { background: var(--navy-deep); color: rgba(255,255,255,0.7); padding: 60px 0 28px; }
+    .foot-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 48px; margin-bottom: 48px; }
+    @media (max-width: 900px) { .foot-grid { grid-template-columns: 1fr 1fr; gap: 32px; } }
+    @media (max-width: 540px) { .foot-grid { grid-template-columns: 1fr; } }
+    footer h5 { color: var(--gold); font-size: 11px; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 16px; font-weight: 600; }
+    footer ul { list-style: none; }
+    footer li { margin-bottom: 8px; font-size: 14px; }
+    .foot-bottom {
+      border-top: 1px solid rgba(178, 145, 70, 0.2); padding-top: 24px;
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; font-size: 13px;
+    }
+    .foot-brand {
+      font-family: 'Playfair Display', serif; font-size: 26px;
+      color: var(--white); margin-bottom: 4px; font-weight: 500;
+    }
+    .foot-brand span { color: var(--gold); font-style: italic; }
+    .foot-license { font-size: 11px; letter-spacing: 1.5px; color: var(--gold); margin-bottom: 14px; }
+  </style>
+</head>
+<body>
+
+<div class="care-bar">
+  Top 1% in Greater Vancouver since 2015. Medallion Club since 2010. <strong>778-858-0996</strong>
+</div>
+
+<header>
+  <div class="container nav">
+    <div class="brand-block">
+      <a href="#" class="brand">Mai <span>Real Estate Group</span></a>
+      <div class="brand-sub">Denise Mai PREC* · eXp Realty Vancouver</div>
+    </div>
+    <nav class="nav-links">
+      <a href="#sellers">Sellers</a>
+      <a href="#buyers">Buyers</a>
+      <a href="#investors">Investors</a>
+      <a href="#process">Process</a>
+      <a href="#neighborhoods">Neighborhoods</a>
+      <a href="#denise">About</a>
+    </nav>
+    <a href="tel:7788580996" class="nav-call">778-858-0996</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="hero-eyebrow">Top 1% Greater Vancouver · Medallion Club Since 2010</div>
+      <h1>Vancouver real estate, <em>done for you.</em> By the team in the top 1% of every year since 2015.</h1>
+      <p class="hero-sub">Denise Mai PREC* and the Mai Real Estate Group sell Vancouver, Burnaby, Richmond, North Van, West Van, and Coquitlam homes faster, for more, with less stress. RE/MAX Hall of Fame. eXp Realty ICON Agent. 12+ years. 14 consecutive years in the Medallion Club. White-glove from list to close.</p>
+      <div class="hero-phone-line">
+        <span class="or">Or call directly</span>
+        <span class="num">778-858-0996</span>
+      </div>
+    </div>
+    <div class="lead-card">
+      <div class="lead-card-title">What's my home worth?</div>
+      <div class="lead-card-sub">Personalized in-person valuation. Market trend analysis. No-pressure consultation.</div>
+      <form class="lead-form" id="valuation-form">
+        <input type="text" placeholder="Property address" required>
+        <input type="text" placeholder="Your name" required>
+        <input type="email" placeholder="Email" required>
+        <input type="tel" placeholder="Phone (so we can confirm)" required>
+        <button type="submit">Get My Valuation</button>
+      </form>
+      <div class="lead-card-note">Reply within one business day. Confidential. Never sold or shared.</div>
+    </div>
+  </div>
+</section>
+
+<section class="accolades-bar">
+  <div class="container accolades">
+    <div class="accolade">
+      <span class="accolade-num">Top <em>1%</em></span>
+      <div class="accolade-lbl">President's Club Since 2015</div>
+    </div>
+    <div class="accolade">
+      <span class="accolade-num">14 <em>yrs</em></span>
+      <div class="accolade-lbl">Medallion Club Tenure</div>
+    </div>
+    <div class="accolade">
+      <span class="accolade-num">RE/MAX</span>
+      <div class="accolade-lbl">Hall of Fame 2015</div>
+    </div>
+    <div class="accolade">
+      <span class="accolade-num">ICON</span>
+      <div class="accolade-lbl">eXp Realty Agent Since 2020</div>
+    </div>
+    <div class="accolade">
+      <span class="accolade-num">2x <em>TEDx</em></span>
+      <div class="accolade-lbl">Speaker</div>
+    </div>
+  </div>
+</section>
+
+<section id="sellers">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Three Audiences. Three Funnels.</div>
+      <h2 class="section-title">Whoever you are <em>in the Vancouver market</em>, the team plays the same role: expert in your corner.</h2>
+      <p class="section-sub">Pick the path that fits where you are right now. Each one starts with a no-pressure conversation.</p>
+    </div>
+
+    <div class="audiences-grid">
+      <div class="audience">
+        <div class="audience-vis s1">
+          <div class="audience-tag">Sellers</div>
+          <div class="audience-mark">S</div>
+        </div>
+        <div class="audience-body">
+          <h3>Sell faster. For more. Less stress.</h3>
+          <p>Customized listing marketing video, professional photography, MLS strategy, multi-platform exposure (Zillow, Trulia, REALTOR.ca, social), and the Mai Group's negotiation desk closing the deal.</p>
+          <ul>
+            <li>Free in-person valuation + market trend analysis</li>
+            <li>Custom listing video produced for every property</li>
+            <li>Strategic staging consultation included</li>
+            <li>Multi-channel marketing across MLS, web, and social</li>
+          </ul>
+          <a href="#" class="audience-cta">Sell with the Mai Group →</a>
+        </div>
+      </div>
+
+      <div class="audience" id="buyers">
+        <div class="audience-vis s2">
+          <div class="audience-tag">Buyers</div>
+          <div class="audience-mark">B</div>
+        </div>
+        <div class="audience-body">
+          <h3>Find the right home. Avoid the bad ones.</h3>
+          <p>AI-powered property search, neighborhood-deep market intelligence, and a buyer's agent who tells you when to walk away. First-time buyers, families upsizing, downsizers, and luxury buyers all served.</p>
+          <ul>
+            <li>Off-market and pre-MLS access through eXp network</li>
+            <li>Neighborhood-by-neighborhood price intelligence</li>
+            <li>Mortgage pre-approval coordination</li>
+            <li>Negotiation by 12+ year veteran</li>
+          </ul>
+          <a href="#" class="audience-cta">Start a buyer search →</a>
+        </div>
+      </div>
+
+      <div class="audience" id="investors">
+        <div class="audience-vis s3">
+          <div class="audience-tag">Investors</div>
+          <div class="audience-mark">I</div>
+        </div>
+        <div class="audience-body">
+          <h3>Build your Vancouver investment portfolio.</h3>
+          <p>Denise owns multiple investment properties personally. The Mai Group sources, analyzes, and helps acquire single-family rental, multi-family, and pre-construction opportunities across the Lower Mainland.</p>
+          <ul>
+            <li>Cap rate and cash-flow analysis on every property</li>
+            <li>Pre-construction opportunities through eXp network</li>
+            <li>1031-equivalent (Section 44) tax strategy intros</li>
+            <li>Property management referrals to vetted partners</li>
+          </ul>
+          <a href="#" class="audience-cta">Discuss an investment →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="differentiator">
+  <div class="container diff-grid">
+    <div class="diff-vis">
+      <div class="diff-vis-tag">The Mai Group Advantage</div>
+      <div class="diff-vis-mark">"Powerful luxury marketing that <em>captivates and sells.</em>"</div>
+      <div class="diff-vis-foot">Custom listing videos, professional photography, floor plans, multi-channel ads, and curated open houses. Every listing. No upcharge.</div>
+    </div>
+    <div class="diff-info">
+      <div class="section-eyebrow">Why we win listings other Vancouver agents lose</div>
+      <h2>Most Vancouver realtors run the same playbook. <em>We don't.</em></h2>
+      <p>Eighty percent of Vancouver listings get the same treatment: a few photos, an MLS upload, a generic "open house this weekend." The Mai Group's listings feature professionally produced video, market-trend pricing analysis, and a marketing rollout designed to drive qualified buyers to the property in the first 7 days.</p>
+      <ul class="diff-list">
+        <li>
+          <strong>Custom listing video for every property</strong>
+          Cinematic walkthrough, neighborhood context, and seller-story narrative. Distributed across MLS, our 17.8K social audience, and paid Vancouver-targeted ads.
+        </li>
+        <li>
+          <strong>Strategic pricing, not optimistic pricing</strong>
+          Market trend analysis based on the last 90 days of sold comps in your specific neighborhood. Set the price that brings multiple offers, not the price that sits.
+        </li>
+        <li>
+          <strong>Negotiation by a 12-year veteran</strong>
+          Denise has personally negotiated transactions through 2018 corrections, 2020 COVID volatility, and the 2022-2024 rate-cycle pricing shifts.
+        </li>
+        <li>
+          <strong>Closing concierge from offer to keys</strong>
+          Lawyer coordination, transfer documents, property tax adjustments, utility transitions. The team handles every step so you don't.
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">How It Works</div>
+      <h2 class="section-title">From valuation to keys-in-hand in <em>six clear steps.</em></h2>
+      <p class="section-sub">Most sellers list within 30 days of our first conversation. The process is the same whether your home sells in a week or three months.</p>
+    </div>
+    <div class="process-grid">
+      <div class="step"><div class="step-num">01</div><h4>Choose Your Realtor</h4><p>We meet, look at the property, share comparable sales, and answer every question. Zero pressure to list with us.</p></div>
+      <div class="step"><div class="step-num">02</div><h4>Evaluate the Market</h4><p>Last 90 days of sold comps in your neighborhood. Active competing listings. Price-to-list-ratio trends. We set the price that brings multiple offers.</p></div>
+      <div class="step"><div class="step-num">03</div><h4>Prepare the Home</h4><p>Staging consultation, recommended repairs, professional photography, and the custom listing video. Most homes need 7-14 days of prep.</p></div>
+      <div class="step"><div class="step-num">04</div><h4>Marketing Launch</h4><p>MLS, REALTOR.ca, Zillow, Trulia, Mai Group social channels (17.8K), targeted Vancouver paid ads, mailout to neighborhood, open houses.</p></div>
+      <div class="step"><div class="step-num">05</div><h4>Negotiate Offers</h4><p>Multiple-offer scenarios run through our pricing-strategy desk. Single-offer negotiations led personally by Denise.</p></div>
+      <div class="step"><div class="step-num">06</div><h4>Close to Keys</h4><p>Lawyer coordination, transfer documents, property tax adjustments, utility transitions. The team manages every detail to closing day.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="neighborhoods" class="neighborhoods">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Neighborhood Expertise</div>
+      <h2 class="section-title">Eight Lower Mainland neighborhoods <em>we know by name.</em></h2>
+      <p class="section-sub">The Mai Group lives where you live. Denise was born and raised in Vancouver and resides in Burnaby. We don't drive in for the showing. We know which block sells at premium, which one drags, and why.</p>
+    </div>
+
+    <div class="nb-grid">
+      <div class="nb-card">
+        <div class="nb-name">Vancouver</div>
+        <div class="nb-stat">CITY · 21 NEIGHBOURHOODS</div>
+        <div class="nb-foot"><strong>Yaletown · Kitsilano · Point Grey</strong>Downtown · West Side · East Van</div>
+      </div>
+      <div class="nb-card">
+        <div class="nb-name">Burnaby</div>
+        <div class="nb-stat">DENISE'S HOME CITY</div>
+        <div class="nb-foot"><strong>Brentwood · Metrotown · Buckingham</strong>Capitol Hill · Sullivan Heights</div>
+      </div>
+      <div class="nb-card">
+        <div class="nb-name">Richmond</div>
+        <div class="nb-stat">10 SUB-AREAS</div>
+        <div class="nb-foot"><strong>Steveston · Brighouse · Riverdale</strong>Terra Nova · Saunders</div>
+      </div>
+      <div class="nb-card">
+        <div class="nb-name">North Vancouver</div>
+        <div class="nb-stat">DISTRICT + CITY</div>
+        <div class="nb-foot"><strong>Lonsdale · Edgemont · Lynn Valley</strong>Deep Cove · Capilano</div>
+      </div>
+      <div class="nb-card">
+        <div class="nb-name">West Vancouver</div>
+        <div class="nb-stat">LUXURY MARKET</div>
+        <div class="nb-foot"><strong>British Properties · Ambleside</strong>Caulfeild · Dundarave</div>
+      </div>
+      <div class="nb-card">
+        <div class="nb-name">Coquitlam</div>
+        <div class="nb-stat">FAMILY DESTINATION</div>
+        <div class="nb-foot"><strong>Burke Mountain · Westwood Plateau</strong>Maillardville · Coquitlam Centre</div>
+      </div>
+      <div class="nb-card">
+        <div class="nb-name">Port Coquitlam</div>
+        <div class="nb-stat">FIRST-TIME BUYER MARKET</div>
+        <div class="nb-foot"><strong>Mary Hill · Birchland Manor</strong>Citadel · Lincoln Park</div>
+      </div>
+      <div class="nb-card">
+        <div class="nb-name">New Westminster</div>
+        <div class="nb-stat">RIVERSIDE MARKET</div>
+        <div class="nb-foot"><strong>Queen's Park · Sapperton</strong>Uptown · Quay</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="denise" class="denise-section">
+  <div class="container denise-grid">
+    <div class="denise-vis">
+      <div class="denise-vis-tag">Founder · Mai Real Estate Group</div>
+      <div class="denise-vis-name">Denise<br>Mai<br>PREC*</div>
+      <div class="denise-vis-credo">"Born and raised in Vancouver. Twelve years in. Top 1% every single year since 2015. I treat your transaction like it's mine."</div>
+    </div>
+    <div class="denise-info">
+      <div class="section-eyebrow">About Denise Mai</div>
+      <h2>From Accenture to Vancouver's <em>top 1% realtor</em> in 12 years.</h2>
+      <p>Denise Mai started her career at Accenture and Johnson & Johnson with a Bachelor of Business Administration in Communications from Simon Fraser University. She left corporate in 2010 to build a real estate practice. Within 12 months she was in the Medallion Club. Within 5 years she was in the top 1%. She has not left either group since.</p>
+      <p>The Mai Real Estate Group represents that approach scaled. Every team member is hand-trained in her systems: market-trend pricing, custom listing marketing video, multi-channel rollout, and a closing-concierge process that handles every detail from the first call to the lawyer's final signature.</p>
+      <p>Denise lives in Burnaby with her family and personally owns multiple investment properties across the Lower Mainland. She is a 2x TEDx speaker on entrepreneurship and women in business, and serves as an ICON Agent at eXp Realty.</p>
+      <div class="denise-quote">"My job is not to sell your house. My job is to make sure you walk away from this transaction in a better financial position than you walked into it."</div>
+      <div class="badges">
+        <span class="badge">Top 1% Vancouver</span>
+        <span class="badge">RE/MAX Hall of Fame 2015</span>
+        <span class="badge">eXp ICON Agent</span>
+        <span class="badge">Medallion Club 14 yrs</span>
+        <span class="badge">2x TEDx Speaker</span>
+        <span class="badge">PREC* Licensed</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="testimonials">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">What Clients Say</div>
+      <h2 class="section-title">Fourteen years of representation. <em>Every one of them recommended.</em></h2>
+    </div>
+
+    <div class="test-grid">
+      <div class="test">
+        <div class="test-stars">★★★★★</div>
+        <div class="test-quote">"Denise sold our Burnaby place in 11 days, $40K over asking. The custom listing video had over 30,000 views before our first open house. We have referred two friends since."</div>
+        <div class="test-author"><strong>Sandra and Jerome</strong>Burnaby seller · sold 2024</div>
+      </div>
+      <div class="test">
+        <div class="test-stars">★★★★★</div>
+        <div class="test-quote">"First-time buyers, terrified. Denise spent six weekends with us, walked away from three places that looked great but had foundation issues. We trust her completely."</div>
+        <div class="test-author"><strong>Priya and Marcus</strong>Coquitlam buyers · purchased 2024</div>
+      </div>
+      <div class="test">
+        <div class="test-stars">★★★★★</div>
+        <div class="test-quote">"I have used Denise for three transactions over six years. Two sales, one purchase. Every single one closed at our number or better. The Mai Group is the only realtor I will work with."</div>
+        <div class="test-author"><strong>Vincent T.</strong>Investor · 3 transactions</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="final-cta">
+  <div class="container final-cta-content">
+    <h2>Ready to find out <em>what your home is really worth?</em></h2>
+    <p>The Mai Group offers free in-person valuations across Vancouver, Burnaby, Richmond, North Van, West Van, Coquitlam, Port Coquitlam, and New Westminster. No obligation. No pressure. One conversation.</p>
+    <div class="final-actions">
+      <a href="#valuation-form" class="cta-primary">Request Free Valuation</a>
+      <div class="phone-large">778-858-0996</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">Mai <span>Real Estate Group</span></div>
+        <div class="foot-license">DENISE MAI PREC* · LIC #160106</div>
+        <p style="font-size: 14px; line-height: 1.6;">Top 1% in Greater Vancouver since 2015. Medallion Club since 2010. eXp Realty ICON Agent. RE/MAX Hall of Fame 2015. Lower Mainland's white-glove DFY real estate team.</p>
+      </div>
+      <div>
+        <h5>Office</h5>
+        <ul>
+          <li>701 W Georgia St #1500</li>
+          <li>Vancouver, BC V6B 1H4</li>
+          <li><br></li>
+          <li><a href="tel:7788580996">778-858-0996</a></li>
+          <li><a href="tel:7787438188">778-743-8188 (office)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Audiences</h5>
+        <ul>
+          <li><a href="#sellers">Sellers</a></li>
+          <li><a href="#buyers">Buyers</a></li>
+          <li><a href="#investors">Investors</a></li>
+          <li><a href="#process">Process</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Areas Served</h5>
+        <ul>
+          <li><a href="#neighborhoods">Vancouver</a></li>
+          <li><a href="#neighborhoods">Burnaby</a></li>
+          <li><a href="#neighborhoods">Richmond</a></li>
+          <li><a href="#neighborhoods">North Vancouver</a></li>
+          <li><a href="#neighborhoods">West Vancouver</a></li>
+          <li><a href="#neighborhoods">Coquitlam</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div>© 2026 Mai Real Estate Group. All rights reserved. Personal Real Estate Corporation.</div>
+      <div>Site by AG1 Consulting · andrei170.github.io/denise-mai-demo/</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll('form').forEach(form => {
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      alert('Demo form. Wire to HighLevel CRM / valuation engine on launch.');
+    });
+  });
+</script>
+
+</body>
+</html>
